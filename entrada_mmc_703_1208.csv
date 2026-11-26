@@ -1,0 +1,6 @@
+﻿matricula_tecnico;nome_tecnico;setor;codigo_equipamento;descricao;fabricante;caracteristica;valor_nominal;valor_medido;tolerancia
+T001;Carlos Silva;Metrologia Industrial;703.1208;Dispositivo de Controle Dimensional;Carl Zeiss;13P_POSICAO_1;10,0000;10,9590;0,1000
+T001;Carlos Silva;Metrologia Industrial;703.1208;Dispositivo de Controle Dimensional;Carl Zeiss;106P_POSICAO_2;25,0000;25,8678;0,1000
+T001;Carlos Silva;Metrologia Industrial;703.1208;Dispositivo de Controle Dimensional;Carl Zeiss;14P_DIAMETRO_1;15,0000;15,0320;0,1000
+T002;Mariana Souza;Metrologia Industrial;MIC-05;Micrômetro Externo 0-25mm;Mitutoyo;PONTO_01;5,0000;5,0020;0,0100
+T002;Mariana Souza;Metrologia Industrial;MIC-05;Micrômetro Externo 0-25mm;Mitutoyo;PONTO_02;20,0000;20,0040;0,0100
